@@ -49,7 +49,6 @@
             </form>
         </div>
     </div>
-
     {{-- BẢN QUYỀN --}}
     <div class="border-t border-gray-700 mt-10 pt-6">
         <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-sm">
